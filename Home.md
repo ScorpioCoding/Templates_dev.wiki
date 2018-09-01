@@ -2,8 +2,37 @@ Welcome to the Templates_dev wiki!
 
 So basicity I'm going to use this wiki page to help me in my creative process.
 This means @first it's going to be messy until I get it up and rolling.
+So lets engage 
 
 
 ***
 
-So first up is the concept I wanna 
+## GENERAL IDEA / CONCEPT
+1. to have a website that displays my demo's and code samples
+2. to have a website that displays my resources  
+  -- Like create a fallback / bookmark page
+3. which to choose ?  
+  -- A landing page with sections?  
+  -- A Multi page design per section?  
+  ==> We going to use both:  
+4. Using both how?
+  -- landing page to display the different sections, for quick selection  
+  -- For more in depth and extension a multi-page per section 
+5. the pro & cons of our choice.  
+  -- pro:  
+  -- -- clarity each page dedicate to a specific chapter thus code is spread over multi-pages  
+  -- con:  
+  -- -- repeat of code -> must create a base template layout html page to copy from
+
+
+## ROUGH MOCK-UP / LAYOUT DESIGN
+1. header:  
+  -- navigation bar: (nav-bar) [Band-logo - brand-name - nav(top-right)]  
+  -- navigation mobile: (nav-mobile) "I'm thinking more for tablets than smartphones"  
+  -- -- hamburger (nav-mobile-btn-open)&(nav-mobile-btn-close) => top-left  
+  -- -- Branding (iether logo or name, maybe both if they fit?)
+  -- -- mobile menu (nav-mobile-menu) silde-in from the left  
+  -- -- mobile menu items (nav-mobile-menu-items) slide in one by one also from the left
+2. main:  
+  -- 
+
