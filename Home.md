@@ -60,6 +60,6 @@ So lets engage
 
 So to the very nice github people out there:  
 -- use the issue tracker to log your work. Use the labels [issues, feature, milestone]  
--- clone the dev branch  or require a new branch for a new feature
+-- clone the dev branch  or require a new branch for a new feature  
    --> pull request the new branch
 
