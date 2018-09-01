@@ -60,6 +60,8 @@ So lets engage
 
 So to the very nice github people out there:  
 -- use the issue tracker to log your work. Use the labels [issues, feature, milestone]  
--- clone the dev branch  or require a new branch for a new feature  
-   --> pull request the new branch
+-- clone the dev branch  
+  --> use `$git checkout <existing branch>`to switch from dev to ...  
+  --> use `$git checkout -b <new branch>`to switch from dev to ...
+  --> then create a pull request via github and I'll pull it in check it out and merge the branch into dev
 
