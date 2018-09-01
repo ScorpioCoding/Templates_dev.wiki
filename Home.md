@@ -42,8 +42,11 @@ So lets engage
   -- -- row 1 => 2x columns [Branding logo + name] - [gap] - [Social (border-left(solid 1px)]  
   -- -- row 2 => 1x column (center) [&copy; copywright]
 
-## DESIGN PRINCEPLES / CHOICES
-1. Sass:
- -- We are going to use sloppy sass => .scss
- -- We are going to use the 7-1 pattern  
-##### for those reading this wiki [7-1 pattern](https://sass-guidelin.es/#architecture) 
+## DESIGN PRINCIPLES / CHOICES  
+1. Html: -html5
+2. Sass:  
+ -- We are going to use sloppy sass => .scss  
+ -- We are going to use the [7-1 pattern](https://sass-guidelin.es/#architecture)  
+ -- We're also going to use the sass-naming-convention [lowercase hyphen-delimited](https://sass-guidelin.es/#naming-conventions)
+3. Js  
+ -- We are going to use jQuery
