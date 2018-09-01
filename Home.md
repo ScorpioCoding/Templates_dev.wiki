@@ -50,3 +50,16 @@ So lets engage
  -- We're also going to use the sass-naming-convention [lowercase hyphen-delimited](https://sass-guidelin.es/#naming-conventions)
 3. Js  
  -- We are going to use jQuery
+
+## GIT RULES
+1. Master branch is for Milestone releases
+2. Dev branch is the main clone repo branch where pull requests go
+3. Feature branch is for the different milestones 
+4. Fix is for an error to the Dev repo
+5. HotFix is for an error to the Master repo
+
+So to the very nice github people out there:  
+-- use the issue tracker to log your work. Use the labels [issues, feature, milestone]  
+-- clone the dev branch  or require a new branch for a new feature
+   --> pull request the new branch
+
