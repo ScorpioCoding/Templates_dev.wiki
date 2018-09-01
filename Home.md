@@ -42,4 +42,8 @@ So lets engage
   -- -- row 1 => 2x columns [Branding logo + name] - [gap] - [Social (border-left(solid 1px)]  
   -- -- row 2 => 1x column (center) [&copy; copywright]
 
-
+## DESIGN PRINCEPLES / CHOICES
+1. Sass:
+ -- We are going to use sloppy sass => .scss
+ -- We are going to use the 7-1 pattern  
+##### for those reading this wiki [7-1 pattern](https://sass-guidelin.es/#architecture) 
