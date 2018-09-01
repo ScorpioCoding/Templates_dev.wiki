@@ -34,5 +34,12 @@ So lets engage
   -- -- mobile menu (nav-mobile-menu) silde-in from the left  
   -- -- mobile menu items (nav-mobile-menu-items) slide in one by one also from the left
 2. main:  
-  -- 
+  -- sections  
+  -- -- css flexbox model
+  -- -- card or box model (repeated - flex-wrap)  
+3. footer  
+  -- css grid model  
+  -- -- row 1 => 2x columns [Branding logo + name] - [gap] - [Social (border-left(solid 1px)]  
+  -- -- row 2 => 1x column (center) [&copy; copywright]
+
 
